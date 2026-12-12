@@ -1,0 +1,178 @@
+/**
+ * Catálogo de comedias de CodeFlix Comedia.
+ * La calificación es la del equipo CodeFlix (escala del 1 al 10).
+ */
+const PELICULAS = [
+  {
+    id: "nosotros-los-nobles",
+    titulo: "Nosotros los Nobles",
+    anio: 2013,
+    director: "Gary Alazraki",
+    reparto: ["Gonzalo Vega", "Karla Souza", "Luis Gerardo Méndez", "Juan Pablo Gil"],
+    duracion: 108,
+    clasificacion: "B",
+    subgenero: "Familiar",
+    calificacion: 8.6,
+    emoji: "🎩",
+    sinopsis:
+      "Un millonario finge haber perdido su fortuna para que sus tres hijos consentidos aprendan, por primera vez, a trabajar para vivir.",
+  },
+  {
+    id: "que-culpa-tiene-el-nino",
+    titulo: "¿Qué culpa tiene el niño?",
+    anio: 2016,
+    director: "Gustavo Loza",
+    reparto: ["Karla Souza", "Jesús Zavala"],
+    duracion: 96,
+    clasificacion: "B15",
+    subgenero: "Romántica",
+    calificacion: 7.4,
+    emoji: "👶",
+    sinopsis:
+      "A punto de casarse, Maru descubre que está embarazada de un desconocido que conoció en una boda, y los dos tienen que decidir qué hacer.",
+  },
+  {
+    id: "shrek",
+    titulo: "Shrek",
+    anio: 2001,
+    director: "Andrew Adamson y Vicky Jenson",
+    reparto: ["Mike Myers", "Eddie Murphy", "Cameron Diaz"],
+    duracion: 90,
+    clasificacion: "A",
+    subgenero: "Animada",
+    calificacion: 9.3,
+    emoji: "🧅",
+    sinopsis:
+      "Un ogro gruñón acepta rescatar a una princesa para recuperar la tranquilidad de su pantano, acompañado de un burro que no deja de hablar.",
+  },
+  {
+    id: "chicas-pesadas",
+    titulo: "Chicas pesadas",
+    anio: 2004,
+    director: "Mark Waters",
+    reparto: ["Lindsay Lohan", "Rachel McAdams", "Tina Fey"],
+    duracion: 97,
+    clasificacion: "B",
+    subgenero: "Adolescente",
+    calificacion: 8.9,
+    emoji: "💅",
+    sinopsis:
+      "Cady llega a una preparatoria después de crecer en África y se infiltra en el grupo más popular, hasta que el plan se le sale de control.",
+  },
+  {
+    id: "supercool",
+    titulo: "Supercool",
+    anio: 2007,
+    director: "Greg Mottola",
+    reparto: ["Jonah Hill", "Michael Cera", "Christopher Mintz-Plasse"],
+    duracion: 113,
+    clasificacion: "B15",
+    subgenero: "Adolescente",
+    calificacion: 8.1,
+    emoji: "🎉",
+    sinopsis:
+      "Dos mejores amigos a punto de graduarse viven una noche caótica intentando llegar a la fiesta que podría cambiar su último verano juntos.",
+  },
+  {
+    id: "hechizo-del-tiempo",
+    titulo: "Hechizo del tiempo",
+    anio: 1993,
+    director: "Harold Ramis",
+    reparto: ["Bill Murray", "Andie MacDowell"],
+    duracion: 101,
+    clasificacion: "A",
+    subgenero: "Romántica",
+    calificacion: 9.1,
+    emoji: "⏰",
+    sinopsis:
+      "Un meteorólogo arrogante queda atrapado repitiendo el mismo día una y otra vez, y solo saldrá cuando aprenda a ser mejor persona.",
+  },
+  {
+    id: "una-eva-y-dos-adanes",
+    titulo: "Una Eva y dos Adanes",
+    anio: 1959,
+    director: "Billy Wilder",
+    reparto: ["Marilyn Monroe", "Tony Curtis", "Jack Lemmon"],
+    duracion: 121,
+    clasificacion: "B",
+    subgenero: "Clásica",
+    calificacion: 9.0,
+    emoji: "🎷",
+    sinopsis:
+      "Dos músicos que presenciaron un crimen de la mafia se disfrazan de mujeres y se unen a una orquesta femenina para escapar.",
+  },
+  {
+    id: "y-donde-esta-el-piloto",
+    titulo: "¿Y dónde está el piloto?",
+    anio: 1980,
+    director: "Jim Abrahams, David Zucker y Jerry Zucker",
+    reparto: ["Robert Hays", "Julie Hagerty", "Leslie Nielsen"],
+    duracion: 88,
+    clasificacion: "B",
+    subgenero: "Parodia",
+    calificacion: 8.4,
+    emoji: "✈️",
+    sinopsis:
+      "Un expiloto con miedo a volar tiene que tomar los controles de un avión cuando la tripulación se intoxica con la comida del vuelo.",
+  },
+  {
+    id: "monty-python-santo-grial",
+    titulo: "Monty Python y el Santo Grial",
+    anio: 1975,
+    director: "Terry Gilliam y Terry Jones",
+    reparto: ["Graham Chapman", "John Cleese", "Eric Idle"],
+    duracion: 91,
+    clasificacion: "B",
+    subgenero: "Absurda",
+    calificacion: 8.7,
+    emoji: "🥥",
+    sinopsis:
+      "El rey Arturo y sus caballeros buscan el Santo Grial en una aventura llena de conejos asesinos, cocos y caballeros que dicen «Ni».",
+  },
+  {
+    id: "el-gran-hotel-budapest",
+    titulo: "El Gran Hotel Budapest",
+    anio: 2014,
+    director: "Wes Anderson",
+    reparto: ["Ralph Fiennes", "Tony Revolori", "Saoirse Ronan"],
+    duracion: 99,
+    clasificacion: "B15",
+    subgenero: "Absurda",
+    calificacion: 8.8,
+    emoji: "🏨",
+    sinopsis:
+      "El conserje de un hotel legendario y su joven botones quedan envueltos en el robo de una pintura y una disputa por una herencia.",
+  },
+  {
+    id: "legalmente-rubia",
+    titulo: "Legalmente rubia",
+    anio: 2001,
+    director: "Robert Luketic",
+    reparto: ["Reese Witherspoon", "Luke Wilson", "Selma Blair"],
+    duracion: 96,
+    clasificacion: "A",
+    subgenero: "Romántica",
+    calificacion: 7.9,
+    emoji: "⚖️",
+    sinopsis:
+      "Elle entra a la escuela de Derecho de Harvard para recuperar a su exnovio y descubre que es mucho mejor abogada de lo que todos creían.",
+  },
+  {
+    id: "hot-fuzz",
+    titulo: "Hot Fuzz",
+    anio: 2007,
+    director: "Edgar Wright",
+    reparto: ["Simon Pegg", "Nick Frost"],
+    duracion: 121,
+    clasificacion: "B15",
+    subgenero: "Parodia",
+    calificacion: 8.5,
+    emoji: "🚓",
+    sinopsis:
+      "Un policía demasiado eficiente es enviado a un pueblo tranquilo donde, según todos, nunca pasa nada, hasta que empiezan los «accidentes».",
+  },
+];
+
+if (typeof module !== "undefined") {
+  module.exports = { PELICULAS };
+}
