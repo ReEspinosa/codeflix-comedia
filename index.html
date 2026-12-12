@@ -3,42 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CodeFlix Comedia · Inicio</title>
-  <meta name="claude:search" content="Sitio web escolar de cine de comedia, parte de la compañía ficticia CodeFlix. Tiene catálogo de 12 comedias con búsqueda, filtros por subgénero y década, fichas de detalle y un formulario de recomendaciones. Diseño amarillo y negro con pósters ilustrados tipo cómic.">
-  <meta name="description" content="Comedias para reír: catálogo, fichas y recomendaciones de CodeFlix Comedia.">
+  <title>CodeFlix Comedia</title>
+  <meta name="claude:search" content="Sitio web escolar de cine de comedia, parte de la compañía ficticia CodeFlix, con estilo de plataforma de streaming. Tiene catálogo de 12 comedias con búsqueda, filtros por subgénero y década, fichas de detalle y un formulario de recomendaciones. Diseño oscuro con paneles de vidrio translúcido y acentos amarillos.">
+  <meta name="description" content="Comedias para reírse en serio: catálogo, fichas y recomendaciones de CodeFlix Comedia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body data-pagina="inicio">
-  <main id="contenido">
-    <section class="portada">
-      <div class="portada-texto">
-        <p class="etiqueta">Una división de CodeFlix</p>
-        <h1>Cine para <span class="subrayado">reírse</span> en serio.</h1>
-        <p class="portada-lema">Clásicos, parodias, comedias mexicanas y animadas: <strong id="total-peliculas">12</strong> películas en <strong id="total-subgeneros">7</strong> subgéneros, elegidas por el equipo Comedia.</p>
-        <div class="acciones">
-          <a class="boton" href="catalogo.html">Ver catálogo</a>
-          <button class="boton boton-claro" data-azar>🎲 Comedia al azar</button>
-        </div>
+  <main id="contenido" class="contenedor">
+    <section id="portada" class="portada" aria-label="Comedia destacada"></section>
+    <div id="filas"></div>
+    <section class="invitacion vidrio">
+      <div>
+        <h2>¿Falta tu comedia favorita?</h2>
+        <p>Recomiéndala y el equipo la considera para el catálogo.</p>
       </div>
-      <div class="portada-risas" aria-hidden="true"><span>JA</span><span>JA</span><span>JA</span></div>
-    </section>
-
-    <section class="seccion">
-      <div id="destacada" class="destacada"></div>
-    </section>
-
-    <section class="seccion">
-      <div class="seccion-encabezado">
-        <h2>Las mejor calificadas</h2>
-        <a href="catalogo.html">Ver todas →</a>
-      </div>
-      <div id="top" class="rejilla"></div>
-    </section>
-
-    <section class="seccion invitacion">
-      <h2>¿Falta tu comedia favorita?</h2>
-      <p>Recomiéndala y el equipo la considera para el catálogo.</p>
-      <a class="boton" href="recomendar.html">Recomendar una comedia</a>
+      <a class="boton boton-sol" href="recomendar.html">Recomendar una comedia</a>
     </section>
   </main>
   <script src="js/datos.js"></script>

@@ -4,16 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Recomendar · CodeFlix Comedia</title>
-  <meta name="claude:search" content="Sitio web escolar de cine de comedia, parte de la compañía ficticia CodeFlix. Tiene catálogo de 12 comedias con búsqueda, filtros por subgénero y década, fichas de detalle y un formulario de recomendaciones. Diseño amarillo y negro con pósters ilustrados tipo cómic.">
+  <meta name="claude:search" content="Sitio web escolar de cine de comedia, parte de la compañía ficticia CodeFlix, con estilo de plataforma de streaming. Tiene catálogo de 12 comedias con búsqueda, filtros por subgénero y década, fichas de detalle y un formulario de recomendaciones. Diseño oscuro con paneles de vidrio translúcido y acentos amarillos.">
   <meta name="description" content="Recomienda una comedia al equipo de CodeFlix Comedia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body data-pagina="recomendar">
-  <main id="contenido" class="seccion recomendar">
-    <div>
+  <main id="contenido" class="contenedor recomendar">
+    <section class="vidrio panel">
       <h1>Recomienda una comedia</h1>
-      <p>¿Cuál te hizo llorar de risa? Cuéntanos y la revisamos para el catálogo.</p>
-
+      <p class="sub">¿Cuál te hizo llorar de risa? Cuéntanos y la revisamos para el catálogo.</p>
       <form id="form-recomendar" class="formulario" novalidate>
         <label class="campo">
           <span>Tu nombre</span>
@@ -25,22 +26,23 @@
           <input name="correo" type="email" autocomplete="email" placeholder="ana@correo.com">
           <small class="error" data-error="correo" aria-live="polite"></small>
         </label>
-        <label class="campo">
+        <label class="campo campo-ancho">
           <span>Título de la comedia</span>
           <input name="titulo">
           <small class="error" data-error="titulo" aria-live="polite"></small>
         </label>
-        <label class="campo">
+        <label class="campo campo-ancho">
           <span>¿Por qué la recomiendas?</span>
           <textarea name="motivo" rows="4"></textarea>
           <small class="error" data-error="motivo" aria-live="polite"></small>
         </label>
-        <button class="boton" type="submit">Enviar recomendación</button>
-        <p id="confirmacion" class="confirmacion" role="status" hidden></p>
+        <div class="campo-ancho">
+          <button class="boton boton-sol" type="submit">Enviar recomendación</button>
+          <p id="confirmacion" class="confirmacion" role="status" hidden></p>
+        </div>
       </form>
-    </div>
-
-    <aside>
+    </section>
+    <aside class="vidrio panel">
       <h2>Recomendaciones recibidas</h2>
       <ul id="lista-recomendaciones" class="lista-recomendaciones"></ul>
     </aside>

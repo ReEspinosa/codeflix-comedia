@@ -13,7 +13,7 @@ const PELICULAS = [
     clasificacion: "B",
     subgenero: "Familiar",
     calificacion: 8.6,
-    emoji: "🎩",
+    colores: ["#1d3b2a", "#d4a72c"],
     sinopsis:
       "Un millonario finge haber perdido su fortuna para que sus tres hijos consentidos aprendan, por primera vez, a trabajar para vivir.",
   },
@@ -27,7 +27,7 @@ const PELICULAS = [
     clasificacion: "B15",
     subgenero: "Romántica",
     calificacion: 7.4,
-    emoji: "👶",
+    colores: ["#7b2d4f", "#f4a6b8"],
     sinopsis:
       "A punto de casarse, Maru descubre que está embarazada de un desconocido que conoció en una boda, y los dos tienen que decidir qué hacer.",
   },
@@ -41,7 +41,7 @@ const PELICULAS = [
     clasificacion: "A",
     subgenero: "Animada",
     calificacion: 9.3,
-    emoji: "🧅",
+    colores: ["#24451a", "#b8d335"],
     sinopsis:
       "Un ogro gruñón acepta rescatar a una princesa para recuperar la tranquilidad de su pantano, acompañado de un burro que no deja de hablar.",
   },
@@ -55,7 +55,7 @@ const PELICULAS = [
     clasificacion: "B",
     subgenero: "Adolescente",
     calificacion: 8.9,
-    emoji: "💅",
+    colores: ["#5e1745", "#ff6fa8"],
     sinopsis:
       "Cady llega a una preparatoria después de crecer en África y se infiltra en el grupo más popular, hasta que el plan se le sale de control.",
   },
@@ -69,7 +69,7 @@ const PELICULAS = [
     clasificacion: "B15",
     subgenero: "Adolescente",
     calificacion: 8.1,
-    emoji: "🎉",
+    colores: ["#1a275c", "#ff7a1a"],
     sinopsis:
       "Dos mejores amigos a punto de graduarse viven una noche caótica intentando llegar a la fiesta que podría cambiar su último verano juntos.",
   },
@@ -83,7 +83,7 @@ const PELICULAS = [
     clasificacion: "A",
     subgenero: "Romántica",
     calificacion: 9.1,
-    emoji: "⏰",
+    colores: ["#0f3550", "#ffd34d"],
     sinopsis:
       "Un meteorólogo arrogante queda atrapado repitiendo el mismo día una y otra vez, y solo saldrá cuando aprenda a ser mejor persona.",
   },
@@ -97,7 +97,7 @@ const PELICULAS = [
     clasificacion: "B",
     subgenero: "Clásica",
     calificacion: 9.0,
-    emoji: "🎷",
+    colores: ["#2b1d18", "#e8c8a0"],
     sinopsis:
       "Dos músicos que presenciaron un crimen de la mafia se disfrazan de mujeres y se unen a una orquesta femenina para escapar.",
   },
@@ -111,7 +111,7 @@ const PELICULAS = [
     clasificacion: "B",
     subgenero: "Parodia",
     calificacion: 8.4,
-    emoji: "✈️",
+    colores: ["#0d4f75", "#cfe8f5"],
     sinopsis:
       "Un expiloto con miedo a volar tiene que tomar los controles de un avión cuando la tripulación se intoxica con la comida del vuelo.",
   },
@@ -125,7 +125,7 @@ const PELICULAS = [
     clasificacion: "B",
     subgenero: "Absurda",
     calificacion: 8.7,
-    emoji: "🥥",
+    colores: ["#3a2c1a", "#cdb67c"],
     sinopsis:
       "El rey Arturo y sus caballeros buscan el Santo Grial en una aventura llena de conejos asesinos, cocos y caballeros que dicen «Ni».",
   },
@@ -139,7 +139,7 @@ const PELICULAS = [
     clasificacion: "B15",
     subgenero: "Absurda",
     calificacion: 8.8,
-    emoji: "🏨",
+    colores: ["#4e2462", "#f29ac0"],
     sinopsis:
       "El conserje de un hotel legendario y su joven botones quedan envueltos en el robo de una pintura y una disputa por una herencia.",
   },
@@ -153,7 +153,7 @@ const PELICULAS = [
     clasificacion: "A",
     subgenero: "Romántica",
     calificacion: 7.9,
-    emoji: "⚖️",
+    colores: ["#8a1450", "#ffc2df"],
     sinopsis:
       "Elle entra a la escuela de Derecho de Harvard para recuperar a su exnovio y descubre que es mucho mejor abogada de lo que todos creían.",
   },
@@ -167,7 +167,7 @@ const PELICULAS = [
     clasificacion: "B15",
     subgenero: "Parodia",
     calificacion: 8.5,
-    emoji: "🚓",
+    colores: ["#0d1b3d", "#e63946"],
     sinopsis:
       "Un policía demasiado eficiente es enviado a un pueblo tranquilo donde, según todos, nunca pasa nada, hasta que empiezan los «accidentes».",
   },
