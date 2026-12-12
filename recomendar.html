@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recomendar · CodeFlix Comedia</title>
+  <meta name="claude:search" content="Sitio web escolar de cine de comedia, parte de la compañía ficticia CodeFlix. Tiene catálogo de 12 comedias con búsqueda, filtros por subgénero y década, fichas de detalle y un formulario de recomendaciones. Diseño amarillo y negro con pósters ilustrados tipo cómic.">
+  <meta name="description" content="Recomienda una comedia al equipo de CodeFlix Comedia.">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="recomendar">
+  <main id="contenido" class="seccion recomendar">
+    <div>
+      <h1>Recomienda una comedia</h1>
+      <p>¿Cuál te hizo llorar de risa? Cuéntanos y la revisamos para el catálogo.</p>
+
+      <form id="form-recomendar" class="formulario" novalidate>
+        <label class="campo">
+          <span>Tu nombre</span>
+          <input name="nombre" autocomplete="name">
+          <small class="error" data-error="nombre" aria-live="polite"></small>
+        </label>
+        <label class="campo">
+          <span>Correo</span>
+          <input name="correo" type="email" autocomplete="email" placeholder="ana@correo.com">
+          <small class="error" data-error="correo" aria-live="polite"></small>
+        </label>
+        <label class="campo">
+          <span>Título de la comedia</span>
+          <input name="titulo">
+          <small class="error" data-error="titulo" aria-live="polite"></small>
+        </label>
+        <label class="campo">
+          <span>¿Por qué la recomiendas?</span>
+          <textarea name="motivo" rows="4"></textarea>
+          <small class="error" data-error="motivo" aria-live="polite"></small>
+        </label>
+        <button class="boton" type="submit">Enviar recomendación</button>
+        <p id="confirmacion" class="confirmacion" role="status" hidden></p>
+      </form>
+    </div>
+
+    <aside>
+      <h2>Recomendaciones recibidas</h2>
+      <ul id="lista-recomendaciones" class="lista-recomendaciones"></ul>
+    </aside>
+  </main>
+  <script src="js/datos.js"></script>
+  <script src="js/logica.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/paginas.js"></script>
+</body>
+</html>
