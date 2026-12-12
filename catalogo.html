@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo · CodeFlix Comedia</title>
+  <meta name="claude:search" content="Sitio web escolar de cine de comedia, parte de la compañía ficticia CodeFlix. Tiene catálogo de 12 comedias con búsqueda, filtros por subgénero y década, fichas de detalle y un formulario de recomendaciones. Diseño amarillo y negro con pósters ilustrados tipo cómic.">
+  <meta name="description" content="Catálogo de comedias con búsqueda, filtros por subgénero y década, y orden.">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="catalogo">
+  <main id="contenido" class="seccion">
+    <div class="seccion-encabezado">
+      <h1>Catálogo de comedias</h1>
+      <button class="boton boton-claro" data-azar>🎲 Al azar</button>
+    </div>
+
+    <form id="filtros" class="filtros" role="search">
+      <label class="campo campo-busqueda">
+        <span>Buscar</span>
+        <input type="search" name="texto" placeholder="Título o director" autocomplete="off">
+      </label>
+      <label class="campo">
+        <span>Subgénero</span>
+        <select name="subgenero" id="subgenero"><option value="">Todos</option></select>
+      </label>
+      <label class="campo">
+        <span>Década</span>
+        <select name="decada" id="decada"><option value="">Todas</option></select>
+      </label>
+      <label class="campo">
+        <span>Ordenar por</span>
+        <select name="orden">
+          <option value="">Sin orden</option>
+          <option value="calificacion-desc">Mejor calificadas</option>
+          <option value="calificacion-asc">Peor calificadas</option>
+          <option value="anio-desc">Más recientes</option>
+          <option value="anio-asc">Más antiguas</option>
+          <option value="titulo">Título (A-Z)</option>
+        </select>
+      </label>
+      <button type="reset" class="boton boton-claro">Limpiar</button>
+    </form>
+
+    <p id="contador" class="contador" aria-live="polite"></p>
+    <div id="resultados" class="rejilla"></div>
+  </main>
+  <script src="js/datos.js"></script>
+  <script src="js/logica.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/paginas.js"></script>
+</body>
+</html>
